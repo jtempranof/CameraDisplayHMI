@@ -1,0 +1,328 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\services\\opcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\services\\opcservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\helpers\\opcuahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\helpers\\opcuahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\services\\cameraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\services\\cameraservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\config\\opcsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\config\\opcsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\services\\loggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\services\\loggingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\cameradisplayhmi.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\cameradisplayhmi.app.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.Shared.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\viewmodels\\imainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\viewmodels\\imainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|c:\\users\\javiertempranofernan\\onedrive - agio global\\escritorio\\guardar tui\\cameradisplayhmi - copy\\cameradisplayhmi\\src\\cameradisplayhmi.app\\cameradisplayhmi.app.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{DCCBC651-720D-4941-AB76-8C99AA224BB6}|src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj|solutionrelative:src\\cameradisplayhmi.app\\cameradisplayhmi.app.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:9:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:6:0:{57d563b6-44a5-47df-85be-f4199ad6b651}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OpcUaHelper.cs",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Helpers\\OpcUaHelper.cs",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\Helpers\\OpcUaHelper.cs",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Helpers\\OpcUaHelper.cs",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\Helpers\\OpcUaHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T06:54:28.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\MainWindow.xaml",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T09:18:49.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CameraService.cs",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Services\\CameraService.cs",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\Services\\CameraService.cs",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Services\\CameraService.cs",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\Services\\CameraService.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAL4AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:20:14.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Program.cs",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\Program.cs",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Program.cs",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:18:37.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\App.xaml",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\App.xaml",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\App.xaml",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-01T09:16:58.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\AssemblyInfo.cs",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T10:05:29.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\App.xaml.cs",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\App.xaml.cs",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\App.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwBoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:18:19.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OpcService.cs",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Services\\OpcService.cs",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\Services\\OpcService.cs",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Services\\OpcService.cs",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\Services\\OpcService.cs",
+              "ViewState": "AgIAAF4BAAAAAAAAAAAmwHEBAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:20:30.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OpcSettings.cs",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Config\\OpcSettings.cs",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\Config\\OpcSettings.cs",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Config\\OpcSettings.cs",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\Config\\OpcSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:29:51.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\appsettings.json",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\appsettings.json",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-01T10:03:07.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-02T18:30:37.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoggingService.cs",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Services\\LoggingService.cs",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\Services\\LoggingService.cs",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\Services\\LoggingService.cs",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\Services\\LoggingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:20:46.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\MainWindow.xaml.cs",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:19:03.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CameraDisplayHMI.App.csproj",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj",
+              "ViewState": "AgIAAAkAAAAAAAAAAAArwBsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-01T10:01:42.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IMainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\ViewModels\\IMainViewModel.cs",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\ViewModels\\IMainViewModel.cs",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\ViewModels\\IMainViewModel.cs",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\ViewModels\\IMainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-01T09:19:56.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Microsoft.NET.Sdk.DefaultItems.Shared.targets",
+              "DocumentMoniker": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.Shared.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.Shared.targets",
+              "ToolTip": "C:\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.Shared.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Program Files\\dotnet\\sdk\\9.0.302\\Sdks\\Microsoft.NET.Sdk\\targets\\Microsoft.NET.Sdk.DefaultItems.Shared.targets",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAYwL0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-01T10:02:23.061Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CameraDisplayHMI.App",
+              "DocumentMoniker": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj",
+              "RelativeDocumentMoniker": "src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj",
+              "ToolTip": "C:\\Users\\JavierTempranoFernan\\OneDrive - Agio Global\\Escritorio\\Guardar TUI\\CameraDisplayHMI - Copy\\CameraDisplayHMI\\src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj",
+              "RelativeToolTip": "src\\CameraDisplayHMI.App\\CameraDisplayHMI.App.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-01T09:32:59.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Professional\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAFIHAAAAAAAAAAAnwGAHAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-11-01T09:32:34.286Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

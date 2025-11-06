@@ -1,0 +1,12 @@
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\obj\Debug\net8.0\CameraDisplayHMI.Core.csproj.AssemblyReference.cache
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\obj\Debug\net8.0\CameraDisplayHMI.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\obj\Debug\net8.0\CameraDisplayHMI.Core.AssemblyInfoInputs.cache
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\obj\Debug\net8.0\CameraDisplayHMI.Core.AssemblyInfo.cs
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\obj\Debug\net8.0\CameraDisplayHMI.Core.csproj.CoreCompileInputs.cache
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\bin\Debug\net8.0\CameraDisplayHMI.Core.deps.json
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\bin\Debug\net8.0\CameraDisplayHMI.Core.dll
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\bin\Debug\net8.0\CameraDisplayHMI.Core.pdb
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\obj\Debug\net8.0\CameraDisplayHMI.Core.dll
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\obj\Debug\net8.0\refint\CameraDisplayHMI.Core.dll
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\obj\Debug\net8.0\CameraDisplayHMI.Core.pdb
+C:\Users\JavierTempranoFernan\OneDrive - Agio Global\Escritorio\Guardar TUI\CameraDisplayHMI\CameraDisplayHMI\src\CameraDisplayHMI.Core\obj\Debug\net8.0\ref\CameraDisplayHMI.Core.dll
